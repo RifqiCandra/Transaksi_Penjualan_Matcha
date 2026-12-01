@@ -1,0 +1,19 @@
+<h3>Tes Ubah Status Pesanan</h3>
+<form method="POST" action="proses_edit.php">
+  ID pesanan: <input type="number" name="id_pesanan" required><br><br>
+  Status pesanan:
+  <select name="status_pesanan">
+    <option>Baru</option>
+    <option>Diproses</option>
+    <option>Selesai</option>
+    <option>Dibatalkan</option>
+  </select><br><br>
+  Status pembayaran:
+  <select name="status_pembayaran">
+    <option>Belum Bayar</option>
+    <option>Menunggu Verifikasi</option>
+    <option>Lunas</option>
+    <option>Gagal</option>
+  </select><br><br>
+  <button type="submit">Simpan Perubahan</button>
+</form>
